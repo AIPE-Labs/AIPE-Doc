@@ -9,4 +9,4 @@ Source: <https://aipel.co.uk/> (accessed 2026-10-20).
 - Website identity: AIPE Labs / Spirit Connect; AI for Power Engineering; Cardiff, United Kingdom. The site's public contact is `info@spiritconnect.co.uk`. Template contact and author fields remain placeholders to avoid implying authorship.
 - `engineering-loop.svg` and `media-poster.svg` are original template illustrations, not assets copied from the source website.
 
-The supplied logos remain the property of their respective rights holders. No trademark license or endorsement is implied. Do not attach unrelated partner logos or imply their endorsement of a document.
+The supplied logos remain the property of their respective rights holders and are not covered by the repository's MIT licence. No trademark license or endorsement is implied. Do not attach unrelated partner logos or imply their endorsement of a document.

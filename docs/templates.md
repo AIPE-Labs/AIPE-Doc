@@ -81,6 +81,7 @@ affect all documents that reference them.
 
 Original logos and colours come from the [AIPE website](https://aipel.co.uk/); see
 [brand provenance](../assets/BRAND.md). System fonts support offline reading; no third-party fonts are
-downloaded. Logos, trademarks and subsequently added content retain their respective rights. No
-distribution licence has been assigned to this repository. Sample text and illustrations do not represent
+downloaded. The templates, stylesheets and scripts are MIT-licensed ([LICENSE](../LICENSE)). The
+AIPE and Spirit Connect names and logos are not covered by that licence, and content added later keeps
+its own rights. Sample text and illustrations do not represent
 validated engineering results.
