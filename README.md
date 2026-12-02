@@ -47,10 +47,12 @@ sharing advice: [docs/templates.md](docs/templates.md).
   or published
 - Developer: Fulong Li
 - Organisation: Spirit Connect / AIPE Labs
-- License: not declared - no distribution licence has been assigned to this repository (`aipe.yaml`:
-  `NOASSERTION`). AIPE and Spirit Connect logos and trademarks remain the property of their rights holders
-  ([assets/BRAND.md](assets/BRAND.md)); sample text and illustrations do not represent validated
+- License: MIT ([LICENSE](LICENSE)) for the templates, stylesheets and scripts. The names "AIPE",
+  "AIPE Labs", "AI for Power Engineering" and "Spirit Connect" and their logos (`assets/aipe-logo.svg`,
+  `assets/spirit-connect.svg`) are not covered by that licence and remain the property of their rights
+  holders ([assets/BRAND.md](assets/BRAND.md)); sample text and illustrations do not represent validated
   engineering results
+- Repository: <https://github.com/AIPE-Labs/AIPE-Doc>
 
 ## Documentation
 

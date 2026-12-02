@@ -57,4 +57,4 @@ scripts/check.mjs             资源与链接检查，无依赖
 
 ## 品牌与许可
 
-Logo 与色彩来自 [AIPE 官网](https://aipel.co.uk/)，来源见 `assets/BRAND.md`。采用系统字体以保证离线可用，未下载第三方字体。Logo、商标及用户后续加入的内容保留各自权利；本仓库尚未指定对外分发许可。模板中的教学文案和图示不代表已验证的工程结果。
+Logo 与色彩来自 [AIPE 官网](https://aipel.co.uk/)，来源见 `assets/BRAND.md`。采用系统字体以保证离线可用，未下载第三方字体。模板、样式表和脚本采用 MIT 许可（见 [LICENSE](LICENSE)）。AIPE 与 Spirit Connect 的名称和 Logo 不在该许可范围内，用户后续加入的内容保留各自权利。模板中的教学文案和图示不代表已验证的工程结果。
